@@ -58,15 +58,15 @@ int sign = -1;
 void loop() {
   // Write the targetX, targetD, targetH values to servos here:
 
-  leg_left_front.setFeetPositionCycloidal(counter);
-  leg_right_front.setFeetPositionCycloidal(counter + 180);
-  leg_left_back.setFeetPositionCycloidal(counter + 180);
-  leg_right_back.setFeetPositionCycloidal(counter);
+  // leg_left_front.setFeetPositionCycloidal(counter);
+  // leg_right_front.setFeetPositionCycloidal(counter + 180);
+  // leg_left_back.setFeetPositionCycloidal(counter + 180);
+  // leg_right_back.setFeetPositionCycloidal(counter);
 
-  // leg_left_back.setFeetPositionStanding(counter);
-  // leg_right_back.setFeetPositionStanding(counter);
-  // leg_left_front.setFeetPositionStanding(counter);
-  // leg_right_front.setFeetPositionStanding(counter);
+  leg_left_back.setFeetPositionStanding(counter);
+  leg_right_back.setFeetPositionStanding(counter);
+  leg_left_front.setFeetPositionStanding(counter);
+  leg_right_front.setFeetPositionStanding(counter);
 
   //leg_right_back.setLegFeetPosition(-40.0f, 130, targetD);
 
@@ -84,9 +84,9 @@ void loop() {
   delay(10);
   
   if (counter<=36000){
-    counter+=10;
+    counter+=5;
     if (counter%90==0){
-      delay(0);
+      delay(5000);
     }
       
   }

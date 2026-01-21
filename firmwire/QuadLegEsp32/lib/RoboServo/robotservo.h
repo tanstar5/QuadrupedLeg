@@ -1,9 +1,9 @@
 #ifndef ROBOTSERVO_H
 #define ROBOTSERVO_H
 
-constexpr float FEMUR_0POS = 10.0f; // zeroth angle of the femur axis with vertical axis
-constexpr float TIBIA_0POS = 105.4f; // zeroth angle of the tibia axis with vertical axis; femur axis is from the joint to the bottom of feet
-constexpr float SHOULDER_0POS = 100.0f;
+constexpr float FEMUR_0POS = 0.0f;//10.0f; // zeroth angle of the femur axis with vertical axis
+constexpr float TIBIA_0POS = 90.0f;//105.4f; // zeroth angle of the tibia axis with vertical axis; femur axis is from the joint to the bottom of feet
+constexpr float SHOULDER_0POS = 90.0f;//100.0f;
 
 constexpr int FEMUR_SERVO_MIDDLE = 135; // since servo rotates from 0 to 270 degrees so middle is 135
 constexpr int TIBIA_SERVO_MIDDLE = 135; // since servo rotates from 0 to 270 degrees so middle is 135
