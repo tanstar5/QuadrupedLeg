@@ -15,6 +15,11 @@ Brief description of the robot leg:
 
 ## 🦿 Leg Specifications
 The Robot leg has three main parts Shoulder, Femur, Tibia. The Femur and Tibia are controlled by co-axial gears whose diameters/number of teeths can be adjusted to tune the gear paramters. The current shared stl files are designed with a gear ratio of 0.536 for tibia and femur and for shoulder it is 0.8
+
+Below are the drawings:
+
+<img src="docs/LegEngineeringDrawing.png" alt="Quadruped Robot Leg" width="600">
+
 | Feature | Description |
 |-------|------------|
 | Degrees of Freedom | e.g. 3 (Hip, Thigh, Knee) |
