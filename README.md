@@ -12,10 +12,10 @@ Below is the schematic of the leg parts:
 
 <table>
   <tr>
-    <td width="60%">
+    <td width="54.2%">
       <img src="docs/Leg_Assembly.gif" width="100%">
     </td>
-    <td width="50%">
+    <td width="54.2%">
       <img src="docs/shoulder_assembly_exploded.gif" width="100%"><br>
       <img src="docs/femur_assembly_exploded.gif" width="100%"><br>
       <img src="docs/tibia_exploded.gif" width="100%">
