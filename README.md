@@ -80,4 +80,3 @@ MIT License
 ## Project Status
 
 Part of the project of a quadruped is shared. A complete design of the robot will be shared upon completion
-
