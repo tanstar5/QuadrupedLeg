@@ -1,4 +1,4 @@
-# Quadruped Robot Leg
+# Modular 3DoF Robot leg
 
 A modular and extensible quadruped robot leg developed for research, simulation, and real-world deployment. The leg features three degrees of freedom (3-DoF) and is specifically designed for servo motor compatibility, with support for modular gear ratio selection. The mechanical architecture is based on a parallelogram leg mechanism, enabling improved kinematic consistency and efficient load distribution.
 
@@ -6,39 +6,66 @@ A modular and extensible quadruped robot leg developed for research, simulation,
 
 ---
 
+## Assembly Guide
+
+Below is the schematic of the leg parts:
+
+<table>
+  <tr>
+    <td width="60%">
+      <img src="docs/Leg_Assembly.gif" width="100%">
+    </td>
+    <td width="50%">
+      <img src="docs/shoulder_assembly_exploded.gif" width="100%"><br>
+      <img src="docs/femur_assembly_exploded.gif" width="100%"><br>
+      <img src="docs/tibia_exploded.gif" width="100%">
+    </td>
+  </tr>
+</table>
+
 ## 📌 Overview
 Brief description of the robot leg:
 - Purpose (research, hobby, education, locomotion experiments, etc.)
 - 3 DOF per leg
-- Actuation type: Servo motors (base dimensions: 40 × 20 mm², height: 39–41 mm)
+- Actuation type: Servo motors (base motor dimensions: 40 × 20 mm², height: 39–41 mm)
 
 The current realization of a single quadruped leg following cycloidal feet trajectory is shown below:
 
 <img src="docs/quadlegtrackingCompressed.gif" alt="Quadruped Robot Leg" width="600">
+
 ---
 
 ## 🦿 Leg Specifications and Control software
-The Robot leg has three main parts Shoulder, Femur, Tibia. The Femur and Tibia are controlled by co-axial gears whose diameters/number of teeths can be adjusted to tune the gear paramters. The current shared stl files are designed with a gear ratio of 0.536 for tibia and femur and for shoulder it is 0.8. The control hardware used is esp32 and arduino framework is used. Miuzei 20kgcm and 45kgcm servo were used for the current project. The servos were controlled using i2c communication from esp32 using pca9865 servo driver. 
+The robot leg consists of three primary segments: the shoulder, femur, and tibia. The femur and tibia joints are actuated using a co-axial gear mechanism, where the gear diameters and number of teeth can be modified to tune the overall gear ratios. The currently shared STL files are designed with a gear ratio of 0.536 for both the femur and tibia joints, while the shoulder joint uses a gear ratio of 0.8.
+
+The control system is based on an ESP32 microcontroller, with firmware developed using the Arduino framework. Miuzei servo motors rated at 20 kg·cm and 45 kg·cm torque are used in the current implementation. Servo control is achieved via I²C communication from the ESP32 using a PCA9685 servo driver. Additionally, a 1.3-inch OLED display is integrated into the system to visualize the real-time joint angles of the leg.
 
 Below are the drawings:
 
 <img src="docs/LegEngineeringDrawing.png" alt="Quadruped Robot Leg" width="600">
 
-While setting the servo mid-positions (for the current status of the robot the servo mid positions are 135 degree as the servo range is from 0-270) the following leg-configuration should be set, else the values need to be changed in the header files before compiling and burning the firmwire.
+### Servo Mid-Position Configuration
+
+When configuring the servo mid-positions, the leg must be set to a specific reference configuration. In the current implementation, the servo mid-position is defined as **135°**, corresponding to the midpoint of the servo’s operating range (**0–270°**).
+
+If the leg is not mechanically aligned to this reference configuration during setup, the corresponding mid-position values must be updated in the relevant header files **before compiling and flashing the firmware**.
+
 
 <img src="docs/MiddleConfiguration.png" alt="Quadruped Robot Leg" width="600">
 
 ---
 
-## 📐 Mechanical Design
-- CAD software used (Fusion 360, SolidWorks, FreeCAD)
-- Joint layout
-- Link dimensions
-- Torque requirements
+## Repository Layout
+- The repository contains mainly the source code to control the leg. The software is developed using PlatformIO in VSCode.
 
 **Files**
 ```text
-mechanical/
- ├── cad/
- ├── stl/
- └── drawings/
+QuadrupedLeg/
+ ├── docs/
+ ├── firmwire/
+        ├── QuadLegEsp32 
+ ├── README.md           
+ └── LICENSE
+
+```
+
