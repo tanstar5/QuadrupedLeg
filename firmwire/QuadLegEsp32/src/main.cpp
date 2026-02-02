@@ -1,3 +1,4 @@
+// This code is written for 4 legs, so for user controlling a single leg can remove other leg objects and related code.
 #include <Arduino.h>
 #include "HardWareConfig.h"
 #include "display.h"
@@ -19,13 +20,6 @@ Leg leg_right_back = Leg(&pwmr, BACK_FEMUR_PIN, BACK_TIBIA_PIN, BACK_SHOULDER_PI
 
 // create math objects here:
 InverseKinematics ik;
-
-// allocate memory for input buffers here:
-float targetX = -57.29f;
-float targetD = 71.30f;
-float targetH = 100.0f;
-char buffer[64];
-uint8_t bufferIndex = 0;
 
 void setup() {
   Serial.begin(115200);

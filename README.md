@@ -23,7 +23,7 @@ Below is the schematic of the leg parts:
   </tr>
 </table>
 
-## 📌 Overview
+## Overview
 Brief description of the robot leg:
 - Purpose (research, hobby, education, locomotion experiments, etc.)
 - 3 DOF per leg
@@ -35,7 +35,7 @@ The current realization of a single quadruped leg following cycloidal feet traje
 
 ---
 
-## 🦿 Leg Specifications and Control software
+## Leg Specifications and Control software
 The robot leg consists of three primary segments: the shoulder, femur, and tibia. The femur and tibia joints are actuated using a co-axial gear mechanism, where the gear diameters and number of teeth can be modified to tune the overall gear ratios. The currently shared STL files are designed with a gear ratio of 0.536 for both the femur and tibia joints, while the shoulder joint uses a gear ratio of 0.8.
 
 The control system is based on an ESP32 microcontroller, with firmware developed using the Arduino framework. Miuzei servo motors rated at 20 kg·cm and 45 kg·cm torque are used in the current implementation. Servo control is achieved via I²C communication from the ESP32 using a PCA9685 servo driver. Additionally, a 1.3-inch OLED display is integrated into the system to visualize the real-time joint angles of the leg.
@@ -68,4 +68,16 @@ QuadrupedLeg/
  └── LICENSE
 
 ```
+
+## Authors
+
+- Developed by Tanumoy Saha
+
+## Licence
+
+MIT License
+
+## Project Status
+
+Part of the project of a quadruped is shared. A complete design of the robot will be shared upon completion
 
